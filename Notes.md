@@ -10,3 +10,13 @@
     * Included aiger.h and aiger.c (possibly not good to do this)
     * Seems to build fine except for an issue with hsc2hs
 * Misc changes suggested by HLint
+
+### Week 6 - 7
+
+* Strengthening (based on CTI) portion of IC3 algorithm written
+* Wrote example that requires strengthening to prove
+    * Wrote in BLIF and used AIGER utilities to convert BLIF circuit into AIGER format
+    * Debugging based on results from testing on the example
+* Compared results with reference implementation
+    * Agreement on all simple examples
+    * Notes: README has wrong usage information; the reference implementation reads from stdin
