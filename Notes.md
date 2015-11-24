@@ -16,7 +16,8 @@
 * Strengthening (based on CTI) portion of IC3 algorithm written
 * Wrote example that requires strengthening to prove
     * Wrote in BLIF and used AIGER utilities to convert BLIF circuit into AIGER format
-    * Debugging based on results from testing on the example
+    * Debugging based on results from testing on the example in progress
+        * Updating Minisat interface so that conflict vectors can be used for CTI
 * Compared results with reference implementation
-    * Agreement on all simple examples
+    * Agreement on all simple examples that do not require strengthening
     * Notes: README has wrong usage information; the reference implementation reads from stdin
