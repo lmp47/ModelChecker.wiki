@@ -21,3 +21,17 @@
 * Compared results with reference implementation
     * Agreement on all simple examples that do not require strengthening
     * Notes: README has wrong usage information; the reference implementation reads from stdin
+
+### Week 7 - 8
+
+* Reworked strengthening portion of the algorithm
+    * Does not recursively call prove
+        * Consecution query only for current frame
+    * CTIs handled completely by `ctiFound`
+        * Tries to prove all possible literals in the negated CTI clause
+* Another example added
+    * Reference implementation proves it
+    * This does not prove it; cannot prove the CTI is unreachable from the initial state (need to look into/fix)
+* Changes to Minisat interface
+    * Should fix Minisat so that `solver -> solve(*assumps)` does not need to be called before getting assigned or conflicting literals
+* Tests with HUnit and Cabal
