@@ -1,3 +1,5 @@
+# Michaelmas
+
 ### Week 5 - 6
 
 * Updated Minisat interface to be more functional
@@ -35,3 +37,7 @@
 * Changes to Minisat interface
     * Should fix Minisat so that `solver -> solve(*assumps)` does not need to be called before getting assigned or conflicting literals
 * Tests with HUnit and Cabal
+
+# Break
+
+* Fixed implementation errors; can now prove the example that could not be proven previously
