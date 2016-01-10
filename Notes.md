@@ -40,7 +40,7 @@
 
 # Break
 
-* Fixed implementation errors; ~can now prove the example that could not be proven previously~
+* Fixed implementation errors; ~~can now prove the example that could not be proven previously~~
 * Minisat implementation now returns structs; fewer calls necessary
 * Using the SimpSolver will give full models (all variables assigned), except in certain cases...
 * Several issues fixed, but there is still an issue with getting the CTIs:
