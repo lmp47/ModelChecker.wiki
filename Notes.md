@@ -40,10 +40,14 @@
 
 # Break
 
-* Fixed implementation errors; ~~can now prove the example that could not be proven previously~~
+* Fixed implementation errors; can now prove the example that could not be proven previously
 * Minisat implementation now returns structs; fewer calls necessary
 * Using the SimpSolver will give full models (all variables assigned), except in certain cases...
 * Several issues fixed, but there is still an issue with getting the CTIs:
-    * Minisat appears to give SAT results for things that are sometimes not satisfiable
-    * E.g. from the example that cannot be proven by this implementation, using the SimpSolver seems to yield a model for a certain set of clauses; asserting the assignments provided in the model and querying again will give an UNSAT result
-       * Converting the clauses to DIMACS CNF format (see cnfTest) gives the same results
+    * ~~Minisat appears to give SAT results for things that are sometimes not satisfiable~~
+    * ~~E.g. from the example that cannot be proven by this implementation, using the SimpSolver seems to yield a model for a certain set of clauses; asserting the assignments provided in the model and querying again will give an UNSAT result~~
+       * ~~Converting the clauses to DIMACS CNF format (see cnfTest) gives the same results~~
+    * Seems to be solved:
+        * Updated version of gcc (problems with Minisat on older versions of gcc)
+        * Updated Minisat interface to match the output when solving with DIMACS CNF input to Minisat
+            * Using SimpSolver without trying to get further assignments seems to solve the examples correctly
